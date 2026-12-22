@@ -109,5 +109,3 @@ B.Tech – Computer Science and Engineering (AI & ML)
 Siksha 'O' Anusandhan University
 
 ---
-
-*This project is developed as part of an academic initiative focused on applying Artificial Intelligence and Machine Learning techniques to student dropout risk prediction.*
