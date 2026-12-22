@@ -102,9 +102,4 @@ Random Forest and LightGBM have been implemented and evaluated. The remaining mo
 
 The proposed system is intended to serve as a human-centered decision-support tool for educators rather than an automated mechanism for making decisions about students.
 
-## Author
-
-**Anjali Padhi**  
-B.Tech – Computer Science and Engineering (AI & ML)  
-Siksha 'O' Anusandhan University
 
